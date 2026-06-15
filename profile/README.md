@@ -1,6 +1,7 @@
 <p align ="left">
-  <img width="301" height="334" alt="logo_pros" src="https://github.com/user-attachments/assets/334b3c42-8500-4b19-8330-08f10a54ac16" />
+  <img width="201" height="204" alt="logo_pros" src="https://github.com/user-attachments/assets/334b3c42-8500-4b19-8330-08f10a54ac16" />
 </p>
+
 # 🚀 PROSOLUCION
 > Plataforma integral de gestión y automatización para servicios técnicos y profesionales en Latinoamérica.
 
